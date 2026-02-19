@@ -1,0 +1,8 @@
+{
+  "to": "+1234567890",
+  "message": "Hi Test,\n\nGot your test email! Everything is working on my end. Let me know if you need anything.\n\nBest regards",
+  "timestamp": "2026-02-14T14:00:55.540760+00:00",
+  "plan_ref": "PLAN_whatsapp_20260214T1400.md",
+  "status": "sent",
+  "sent_at": "2026-02-14T14:03:15.424Z"
+}

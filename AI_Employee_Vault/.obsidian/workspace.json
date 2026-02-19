@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "7faaab57f95ce045",
+    "type": "split",
+    "children": [
+      {
+        "id": "6193a067066156cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c969cd79e5989299",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Done/Business/PLAN_whatsapp_20260214T0942.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PLAN_whatsapp_20260214T0942"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "85c304e80de0d599",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb13007bb8c31eb6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe71ed6fedf00ad5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4ea9ff60ab9902a5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "370b812654bb3004",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4b16c8462e09bc5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d019eb31fa8c6f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "25846ac6c0aed8be",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "5f11b99e1e63e0a0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "aed60417392ae33d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "29c89f8b876d9540",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f3f5b02310ed7152",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c969cd79e5989299",
+  "lastOpenFiles": [
+    "Logs/2026-02-19.json",
+    "Logs/2026-02-17.json",
+    "Done/Business/PLAN_whatsapp_20260213T1034.md",
+    "Done/Business/PLAN_whatsapp_20260213T1029.md",
+    "Done/Business/PLAN_whatsapp_20260214T1048.md",
+    "Done/Business/PLAN_whatsapp_20260214T1333.md",
+    "Dashboard.md",
+    "Plans/Business/PLAN_linkedin_20260215T1826.md",
+    "Plans/Business/PLAN_whatsapp_20260214T1724.md",
+    "Pending_Approval/Business/PLAN_linkedin_20260215T1826.md",
+    "Company_Handbook.md",
+    "Business_Goals.md",
+    "Pending_Approval/Personal/PLAN_whatsapp_20260214T1719.md",
+    "Needs_Action/Personal/EVENT_whatsapp_WA_TEST_PAPPA.md",
+    "Briefings/CEO_Briefing_2026-02-15.md",
+    "Logs/PLAN_social_e2e_test.md_14_post_tweet.completed",
+    "Logs/PLAN_social_e2e_test.md_13_post_tweet.completed",
+    "Logs/PLAN_social_e2e_test.md_12_post_tweet.completed",
+    "Logs/PLAN_social_e2e_test.md_11_post_tweet.completed",
+    "Logs/PLAN_social_e2e_test.md_10_post_tweet.completed",
+    "Logs/PLAN_social_e2e_test.md_9_post_instagram.completed",
+    "Logs/PLAN_social_e2e_test.md_8_post_instagram.completed",
+    "Logs/PLAN_social_e2e_test.md_7_post_instagram.completed",
+    "Logs/PLAN_social_e2e_test.md_3_post_instagram.completed",
+    "Plans/Business/PLAN_social_e2e_test.md",
+    "Plans/Business/PLAN_gmail_20260215T1833.md",
+    "Needs_Action/Business/EVENT_gmail_MSG_802e15cc-1fa2-4cb4-b0ce-ad3d5ec2f98d_at_mail_instagram_com.md",
+    "Needs_Action/Personal/EVENT_gmail_MSG_c1b120c8-3dbb-4b1b-b937-d00d2d2e4a4b_at_facebookmail_com.md",
+    "Plans/Personal/PLAN_gmail_20260215T1830.md",
+    "Needs_Action/Personal/EVENT_gmail_MSG_67520d42-c303-4556-bb2f-dd2b9f81eeb1_at_facebookmail_com.md",
+    "Plans/Personal/PLAN_gmail_20260215T1828.md",
+    "Plans/Business/PLAN_gmail_20260215T1828.md",
+    "Pending_Approval/Business/PLAN_gmail_20260215T1828.md",
+    "Needs_Action/Business/EVENT_gmail_MSG_6991bdd7_050a0220_30b9f7_2fdf_GMR_at_mx_google_com.md",
+    "Needs_Action/Business/EVENT_gmail_MSG_6991bdc2_170a0220_1f6337_53eb_GMR_at_mx_google_com.md",
+    "Needs_Action/Personal/EVENT_gmail_MSG_6991bdc0_170a0220_154d6a_7404_GMR_at_mx_google_com.md"
+  ]
+}

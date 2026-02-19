@@ -1,0 +1,85 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["mcp/email_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "true"
+      }
+    },
+    "browser": {
+      "command": "node",
+      "args": ["mcp/browser_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "true"
+      }
+    },
+    "calendar": {
+      "command": "node",
+      "args": ["mcp/calendar_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "true"
+      }
+    },
+    "odoo": {
+      "command": "node",
+      "args": ["mcp/odoo_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "false",
+        "ODOO_URL": "http://localhost:8069",
+        "ODOO_DB": "odoo",
+        "ODOO_USER": "mn@gmail.com",
+        "ODOO_PASSWORD": "Mm(1234578)"
+      }
+    },
+    "facebook": {
+      "command": "node",
+      "args": ["mcp/facebook_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "false"
+      }
+    },
+    "instagram": {
+      "command": "node",
+      "args": ["mcp/instagram_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "false"
+      }
+    },
+    "twitter": {
+      "command": "node",
+      "args": ["mcp/twitter_mcp.js"],
+      "cwd": ".",
+      "env": {
+        "VAULT_PATH": "./AI_Employee_Vault",
+        "DEV_MODE": "false"
+      }
+    }
+  },
+
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/ralph_wiggum_hook.py"
+          }
+        ]
+      }
+    ]
+  }
+}
