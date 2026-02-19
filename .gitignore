@@ -1,0 +1,73 @@
+# Environment and secrets
+.env
+.env.local
+.env.production
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Node.js
+node_modules/
+mcp/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Vault runtime files (keep structure, ignore runtime data)
+AI_Employee_Vault/Logs/*.json
+AI_Employee_Vault/Needs_Action/Business/*.md
+AI_Employee_Vault/Needs_Action/Personal/*.md
+AI_Employee_Vault/Plans/Business/*.md
+AI_Employee_Vault/Plans/Personal/*.md
+AI_Employee_Vault/Pending_Approval/Business/*.md
+AI_Employee_Vault/Pending_Approval/Personal/*.md
+AI_Employee_Vault/Done/Business/*.md
+AI_Employee_Vault/Done/Personal/*.md
+AI_Employee_Vault/Briefings/*.md
+!AI_Employee_Vault/**/.gitkeep
+
+# WhatsApp session
+whatsapp_session/
+.whatsapp-session/
+
+# LinkedIn session
+.linkedin-session/
+
+# Facebook session
+.facebook-session/
+
+# Instagram session
+.instagram-session/
+
+# Twitter/X session
+.twitter-session/
+
+# Watched files directory (for filesystem watcher testing)
+watched_files/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
