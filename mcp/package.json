@@ -1,0 +1,26 @@
+{
+  "name": "personal-ai-employee-mcp",
+  "version": "1.0.0",
+  "description": "MCP servers for Personal AI Employee actions",
+  "type": "module",
+  "scripts": {
+    "email": "node email_mcp.js",
+    "browser": "node browser_mcp.js",
+    "calendar": "node calendar_mcp.js",
+    "whatsapp": "node whatsapp_bridge.js",
+    "linkedin": "node linkedin_bridge.js",
+    "facebook": "node facebook_bridge.js",
+    "facebook-mcp": "node facebook_mcp.js",
+    "instagram": "node instagram_bridge.js",
+    "instagram-mcp": "node instagram_mcp.js",
+    "twitter": "node twitter_bridge.js",
+    "twitter-mcp": "node twitter_mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "playwright": "^1.58.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

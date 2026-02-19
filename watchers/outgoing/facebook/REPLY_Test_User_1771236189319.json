@@ -1,0 +1,8 @@
+{
+  "to": "Test User",
+  "message": "Hi! This is a test DM reply from the AI Employee.",
+  "timestamp": "2026-02-16T10:03:09.319Z",
+  "plan_ref": "PLAN_social_e2e_test.md",
+  "status": "sent",
+  "sent_at": "2026-02-16T13:14:08.018Z"
+}

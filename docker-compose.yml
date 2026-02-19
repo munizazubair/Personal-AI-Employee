@@ -1,0 +1,55 @@
+services:
+  orchestrator:
+    build: .
+    container_name: ai-employee
+    env_file: .env
+    environment:
+      - ZONE=cloud
+      - ALLOW_SENSITIVE_ACTIONS=false
+    volumes:
+      - ./AI_Employee_Vault:/app/AI_Employee_Vault
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "from pathlib import Path; assert Path('/app/AI_Employee_Vault/Logs').exists()"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+
+  odoo-db:
+    image: postgres:16
+    container_name: ai-employee-odoo-db
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+    volumes:
+      - odoo-db-data:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  odoo:
+    image: odoo:19.0
+    container_name: ai-employee-odoo
+    depends_on:
+      odoo-db:
+        condition: service_healthy
+    environment:
+      - HOST=odoo-db
+      - PORT=5432
+      - USER=odoo
+      - PASSWORD=odoo
+    ports:
+      - "8069:8069"
+    volumes:
+      - odoo-data:/var/lib/odoo
+      - odoo-addons:/mnt/extra-addons
+    restart: unless-stopped
+
+volumes:
+  odoo-db-data:
+  odoo-data:
+  odoo-addons:

@@ -1,0 +1,8 @@
+{
+  "id": "WA_1771080020597_cpsszl",
+  "from": "AI/Spec-Driven Online Hackathon",
+  "from_name": "AI/Spec-Driven Online Hackathon",
+  "message": "Anthropic released a 33-page guide on building Skills. \n\nHere's everything you need to know (under 370 words): \n\nFirst, what are Skills? \n\nA skill is a folder that teaches Claude how to handle specific tasks. You teach it once, and it works every time. No more re-explaining your preferences in every conversation. \n\nSkills aren't locked to Claude. They've been published as an open standard, so you can use them with AI agents like OpenClaw, too. \n\nHere's the simplest way to think about it: \n\nMCP gives Claude access to your tools. Skills teach Claude how to use them well. One without the other is incomplete. \n\nThe guide breaks things down into 3 use cases: \n\nWorkflow Automation: You have processes that need to run the same way every time. A skill can pull your… Read more7:20 pm",
+  "timestamp": "2026-02-14T14:40:20.597Z",
+  "raw_timestamp": "[7:20 pm, 14/02/2026] +92 308 2222158: "
+}
